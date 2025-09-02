@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Startup",
+    "Projects": [
+      {
+        "Path": "EVotingSystem.Api\\EVotingSystem.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "EVotingSystem.Client\\EVotingSystem.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
